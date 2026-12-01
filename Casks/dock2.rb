@@ -1,6 +1,6 @@
 cask "dock2" do
-  version "0.5.0"
-  sha256 "ebdbf2ef48130774f9fc8a67f43f30a528af54225fe07726f7913aefba66b3a6"
+  version "0.5.1"
+  sha256 "44df20d113c86169bd59d127220753ea919f04dc2c3c483e7ce48f133bcd72af"
 
   url "https://github.com/lightningboltemoji/dock2/releases/download/v#{version}/dock2-#{version}.zip"
   name "dock2"
