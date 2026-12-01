@@ -22,12 +22,6 @@ cask "dispctl" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/dispctl"]
   end
 
-  uninstall script: {
-    executable:   "dispctl",
-    args:         ["uninstall"],
-    must_succeed: false,
-  }
-
   zap trash: [
     "~/.config/dispctl",
     "~/Library/Application Support/dispctl",
