@@ -1,6 +1,6 @@
 cask "dispctl" do
-  version "0.1.1"
-  sha256 "b9bdb48dc658d265ff25d00d4f81b4382ae9624b64003dd6c2870fcad28e8c1a"
+  version "0.1.2"
+  sha256 "ce4690a3366fe1cb68b9f572842b0f3cfb33cb5c62c83b0bb2467a6d4bf15e74"
 
   url "https://github.com/lightningboltemoji/dispctl/releases/download/v#{version}/dispctl-#{version}.zip"
   name "dispctl"
