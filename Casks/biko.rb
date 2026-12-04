@@ -1,6 +1,6 @@
 cask "biko" do
-  version "0.1.2"
-  sha256 "f2bf815aaff48597a48268120169948eaacef5936c8f21d581309421e1996587"
+  version "0.2.0"
+  sha256 "99c651642e9cc4a75a9ccbbfac2a19e1183a6820525ee2a1d23c094809062690"
 
   url "https://github.com/lightningboltemoji/biko/releases/download/v#{version}/biko-#{version}.zip"
   name "bikō"
