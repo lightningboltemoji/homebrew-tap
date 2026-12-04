@@ -1,6 +1,6 @@
 cask "emira" do
-  version "0.5.0"
-  sha256 "d2592dca2775d1a8ea8376de94054b207d462a113a261d6d0ff37f2f32463e5c"
+  version "0.5.1"
+  sha256 "3a2bd02874cf2b9c51ed13b3340eb3c43f0d869f6aa6ccb3f9ffbbad0a2a56cd"
 
   url "https://github.com/lightningboltemoji/emira/releases/download/v#{version}/emira-#{version}.zip"
   name "emira"
