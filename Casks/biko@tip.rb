@@ -11,16 +11,16 @@ cask "biko@tip" do
   depends_on arch:  :arm64
   depends_on macos: :tahoe
 
-  app "Biko.app"
+  app "bikō.app"
 
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Biko.app"]
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/bikō.app"]
   end
 
   uninstall quit: "zip.tanner.biko"
 
   zap trash: [
-    "~/Library/Application Support/Biko",
+    "~/Library/Application Support/biko",
     "~/Library/Caches/zip.tanner.biko",
     "~/Library/Containers/zip.tanner.biko.ShareExtension",
     "~/Library/HTTPStorages/zip.tanner.biko",
