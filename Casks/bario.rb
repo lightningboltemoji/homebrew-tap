@@ -1,6 +1,6 @@
 cask "bario" do
-  version "0.5.0"
-  sha256 "fa0b7173907e1e76b9e07e8d05791e475d7514b62da92b7de8fae3453d4c9f46"
+  version "0.6.0"
+  sha256 "4f5bd4274b2c57169472a54afb72d704fd45a646d042a46bfaa5e7e8662923f0"
 
   url "https://github.com/lightningboltemoji/bario/releases/download/v#{version}/bario-#{version}.zip"
   name "Bario"
