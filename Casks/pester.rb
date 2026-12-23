@@ -1,6 +1,6 @@
 cask "pester" do
-  version "0.1.0"
-  sha256 "5aeae18c4839e765a1c1c703fe7f34f90dcb8b96ea936479f05c7020c451d372"
+  version "0.1.1"
+  sha256 "3ebba58be95015a04eda941d639f35ed912ef78ea56087981521cc98a7199a12"
 
   url "https://github.com/lightningboltemoji/pester/releases/download/v#{version}/pester-#{version}.zip"
   name "pester"
