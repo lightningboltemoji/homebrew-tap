@@ -1,6 +1,6 @@
 cask "fiber" do
-  version "0.1.0,158.8127.18"
-  sha256 "be6b158bfda8d276095fc290e972e50e8858af4b8a9536ef6acdfbef11c09b49"
+  version "0.2.0,160.8195.45"
+  sha256 "5454e7db148c951cc9152132deb14322598df4a800ffc979f0326a235b847adf"
 
   url "https://github.com/lightningboltemoji/fiber/releases/download/v#{version.csv.first}/Fiber-#{version.csv.first}c#{version.csv.second}.zip"
   name "Fiber"
