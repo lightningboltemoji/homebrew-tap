@@ -9,7 +9,7 @@ cask "fiber@tip" do
 
   conflicts_with cask: "lightningboltemoji/tap/fiber"
   depends_on arch:  :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Fiber.app"
 
