@@ -4,7 +4,7 @@ cask "pilot-light" do
 
   url "https://github.com/lightningboltemoji/pilot-light/releases/download/v#{version}/pilot-light-#{version}.zip"
   name "pilot-light"
-  desc "Fix 120 Hz stutter on 5K displays by keeping the GPU awake"
+  desc "Fix 120 Hz stutter on external 5K displays with M5 Pro, Max and Ultra"
   homepage "https://github.com/lightningboltemoji/pilot-light"
 
   livecheck do
