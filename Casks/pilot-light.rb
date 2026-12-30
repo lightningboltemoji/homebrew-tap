@@ -1,6 +1,6 @@
 cask "pilot-light" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.1.0"
+  sha256 "cde97b473aebd340ce0d20119035de558c05a2a3d92db2b0b2713d0307ada502"
 
   url "https://github.com/lightningboltemoji/pilot-light/releases/download/v#{version}/pilot-light-#{version}.zip"
   name "pilot-light"
